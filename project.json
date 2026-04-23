@@ -1,0 +1,23 @@
+{
+  "overview": "A premium dark-futuristic personal portfolio for Shamreen, an AI Engineer and Google Student Ambassador. Features glassmorphism UI, neon gradient accents, smooth animations, and showcases AI/ML projects with Dribbble-level visual quality.",
+  "features": [
+    "Dark futuristic hero section with split layout and profile image glow effects",
+    "Fixed glass-blur navigation with smooth scroll",
+    "Portfolio project grid with hover animations",
+    "Services section with glassmorphism cards",
+    "Stats, Process, and Testimonials sections",
+    "Elegant contact section with social links",
+    "Fully responsive design with scroll-triggered animations"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "ai-engineer",
+    "dark-theme",
+    "glassmorphism",
+    "animations",
+    "react",
+    "typescript"
+  ],
+  "last_updated": "2026-04-22T14:53:15.667Z"
+}
